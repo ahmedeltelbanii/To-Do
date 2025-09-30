@@ -1,0 +1,11 @@
+{
+  "lists": [
+    {
+      "id": "1",
+      "name": "Important",
+      "icon": "star",
+      "sorted": false
+    }
+  ],
+  "tasks": []
+}

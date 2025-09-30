@@ -1,0 +1,36 @@
+/* Style Of The List Container */
+
+/* Light Mode */
+
+:root[data-bs-theme="light"] .list-container
+{
+    height: calc(100vh - 57px);
+    background-color: var(--second-light);
+}
+
+/* Dark Mode */
+
+:root[data-bs-theme="dark"] .list-container
+{
+    height: calc(100vh - 57px);
+    background-color: var(--second-dark);
+}
+
+/* Style Of The Add Task Input Field Placeholder */
+
+.list-container .task-add input::placeholder
+{
+    color: var(--primary);
+}
+
+/* Style Of The Sorted By Message */
+
+.list-container .sorted-by
+{
+    font-size: 13px;
+}
+
+.list-container .sorted-by .close-sort i
+{
+    font-size: 14px;
+}

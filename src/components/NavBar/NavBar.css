@@ -1,0 +1,11 @@
+/* Style Of The NavBar */
+
+.navbar
+{
+    z-index: 1046;
+}
+
+.dropdown-menu.show
+{
+    inset: 32px 0px auto auto;
+}

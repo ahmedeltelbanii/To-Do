@@ -1,0 +1,40 @@
+/* Style Of The Task */
+
+/* Light Mode */
+
+:root[data-bs-theme="light"] .task
+{
+    background-color: var(--main-light);
+    transition: background-color 0.2s;
+}
+
+/* Dark Mode */
+
+:root[data-bs-theme="dark"] .task
+{
+    background-color: var(--main-dark);
+    transition: background-color 0.2s;
+}
+
+/* Style Of The Last Task */
+
+.task:last-child
+{
+    margin-bottom: 0;
+}
+
+/* Style Of The Task At Hover */
+
+/* Light Mode */
+
+:root[data-bs-theme="light"] .task:hover
+{
+    background-color: var(--light-hover);
+}
+
+/* Dark Mode */
+
+:root[data-bs-theme="dark"] .task:hover
+{
+    background-color: var(--dark-hover);
+}

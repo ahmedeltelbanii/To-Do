@@ -1,0 +1,36 @@
+/* Style Of The Toggle Button */
+.sidebar-container .toggle
+{
+    padding: 0;
+    background: none;
+    border: none;
+    position: fixed;
+    top: 81px;
+    left: 16px;
+    z-index: 1046;
+}
+
+/* Style Of The SideBar Offcanvas */
+.sidebar-container .sidebar
+{
+    padding-top: 67px;
+    height: calc(100vh - 57px);
+}
+
+/* Style Of The Divider Element */
+.sidebar-container .sidebar .divider
+{
+    height: 1px;
+}
+
+/* Style Of The Create List Input Field Placeholder */
+.sidebar-container .sidebar .list-create input::placeholder
+{
+    color: var(--primary);
+}
+
+.offcanvas-backdrop,
+.offcanvas.offcanvas-start
+{
+    top: 57px;
+}
